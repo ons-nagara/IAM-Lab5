@@ -1,0 +1,16 @@
+Key                  Value
+---                  -----
+alias                map[canonical_id:489c991b-4f86-0cf5-a5a2-f7ef64d3ebfb creation_time:2026-12-29T14:55:00.083999598Z id:6dcf227d-6d22-9790-5a2e-9b1031781858 last_update_time:2026-12-29T14:55:00.084037196Z merged_from_canonical_ids:<nil> metadata:<nil> mount_accessor:auth_oidc_3ef1cfde mount_path:auth/oidc/ mount_type:oidc name:PAM-Operators]
+creation_time        2026-12-29T14:54:56.328141327Z
+id                   489c991b-4f86-0cf5-a5a2-f7ef64d3ebfb
+last_update_time     2026-12-29T14:55:00.084029646Z
+member_entity_ids    [58338702-1f7f-cc6f-36ff-7cf7e39d0a26]
+member_group_ids     <nil>
+metadata             <nil>
+modify_index         4
+name                 pam-operator
+namespace_id         root
+parent_group_ids     <nil>
+policies             [pam-operator]
+scim_client_id       n/a
+type                 external

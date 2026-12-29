@@ -1,0 +1,6 @@
+Key                    Value
+---                    -----
+dn                     CN=svc-backup,OU=PAM-Managed,DC=lab,DC=local
+last_vault_rotation    2026-12-29T18:53:58.549187466+01:00
+rotation_period        24h
+username               svc-backup

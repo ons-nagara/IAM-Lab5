@@ -1,0 +1,16 @@
+Key                  Value
+---                  -----
+alias                map[canonical_id:dc65882c-8afe-51f2-d64e-e5bed5bbae8f creation_time:2026-12-29T14:54:55.978739768Z id:a85bb538-3956-ef75-038a-e704354a0f11 last_update_time:2026-12-29T14:54:55.978796498Z merged_from_canonical_ids:<nil> metadata:<nil> mount_accessor:auth_oidc_3ef1cfde mount_path:auth/oidc/ mount_type:oidc name:PAM-Admins]
+creation_time        2026-12-29T14:54:55.323068496Z
+id                   dc65882c-8afe-51f2-d64e-e5bed5bbae8f
+last_update_time     2026-12-29T14:54:55.97879183Z
+member_entity_ids    [b1985417-9433-bcc5-995c-f2a960011535]
+member_group_ids     <nil>
+metadata             <nil>
+modify_index         4
+name                 pam-admin
+namespace_id         root
+parent_group_ids     <nil>
+policies             [pam-admin]
+scim_client_id       n/a
+type                 external

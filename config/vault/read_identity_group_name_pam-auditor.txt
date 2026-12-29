@@ -1,0 +1,16 @@
+Key                  Value
+---                  -----
+alias                map[canonical_id:ff76bdf6-2ef5-82db-f490-3754ca6cfb99 creation_time:2026-12-29T14:55:06.048444877Z id:9bc3163d-7252-1675-0d19-f70c7e5adf4f last_update_time:2026-12-29T14:55:06.048469551Z merged_from_canonical_ids:<nil> metadata:<nil> mount_accessor:auth_oidc_3ef1cfde mount_path:auth/oidc/ mount_type:oidc name:PAM-Auditors]
+creation_time        2026-12-29T14:55:05.783653569Z
+id                   ff76bdf6-2ef5-82db-f490-3754ca6cfb99
+last_update_time     2026-12-29T14:55:06.04846407Z
+member_entity_ids    [8681c380-3359-994e-317b-918986b3fb69]
+member_group_ids     <nil>
+metadata             <nil>
+modify_index         4
+name                 pam-auditor
+namespace_id         root
+parent_group_ids     <nil>
+policies             [pam-auditor]
+scim_client_id       n/a
+type                 external

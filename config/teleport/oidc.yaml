@@ -1,0 +1,14 @@
+kind: oidc
+version: v3
+metadata:
+  name: keycloak
+spec:
+  display: Keycloak
+  issuer_url: http://keycloak.lab.local:8080/realms/lab-realm
+  client_id: teleport
+  client_secret: "***"
+  redirect_url: ['https://teleport.lab.local:3080/v1/webapi/oidc/callback']
+  claims_to_roles:
+    - {claim: groups, value: PAM-Admins,    roles: [linux-admin, pam-approver]}
+    - {claim: groups, value: PAM-Operators, roles: [linux-operator]}
+    - {claim: groups, value: PAM-Auditors,  roles: [auditor]}

@@ -1,0 +1,117 @@
+[
+  {
+    "id": "e08e3ec7-784f-477c-9219-db8fd9f62b01",
+    "requirement": "DISABLED",
+    "displayName": "Cookie",
+    "requirementChoices": [
+      "REQUIRED",
+      "ALTERNATIVE",
+      "DISABLED"
+    ],
+    "configurable": false,
+    "providerId": "auth-cookie",
+    "level": 0,
+    "index": 0
+  },
+  {
+    "id": "434098e1-6ad0-458b-a555-09c8258fab3b",
+    "requirement": "DISABLED",
+    "displayName": "Kerberos",
+    "requirementChoices": [
+      "REQUIRED",
+      "ALTERNATIVE",
+      "DISABLED"
+    ],
+    "configurable": false,
+    "providerId": "auth-spnego",
+    "level": 0,
+    "index": 1
+  },
+  {
+    "id": "d5ae53bd-6c9c-4c94-ac2d-e3a95f2efe67",
+    "requirement": "ALTERNATIVE",
+    "displayName": "Identity Provider Redirector",
+    "requirementChoices": [
+      "REQUIRED",
+      "ALTERNATIVE",
+      "DISABLED"
+    ],
+    "configurable": true,
+    "providerId": "identity-provider-redirector",
+    "level": 0,
+    "index": 2
+  },
+  {
+    "id": "807d46df-882d-4df7-ac63-93112ddeb333",
+    "requirement": "ALTERNATIVE",
+    "displayName": "browser-mfa forms",
+    "description": "Username, password, otp and other auth forms.",
+    "requirementChoices": [
+      "REQUIRED",
+      "ALTERNATIVE",
+      "DISABLED",
+      "CONDITIONAL"
+    ],
+    "configurable": false,
+    "authenticationFlow": true,
+    "flowId": "95500aa0-734e-44c1-b2e4-5f09ca8020f6",
+    "level": 0,
+    "index": 3
+  },
+  {
+    "id": "211d4c46-d4ae-43cc-ba93-aec7109fde45",
+    "requirement": "REQUIRED",
+    "displayName": "Username Password Form",
+    "requirementChoices": [
+      "REQUIRED"
+    ],
+    "configurable": false,
+    "providerId": "auth-username-password-form",
+    "level": 1,
+    "index": 0
+  },
+  {
+    "id": "7f63c595-26fd-4b69-85b3-9e3f22f4e54c",
+    "requirement": "REQUIRED",
+    "displayName": "browser-mfa Browser - Conditional OTP",
+    "description": "Flow to determine if the OTP is required for the authentication",
+    "requirementChoices": [
+      "REQUIRED",
+      "ALTERNATIVE",
+      "DISABLED",
+      "CONDITIONAL"
+    ],
+    "configurable": false,
+    "authenticationFlow": true,
+    "flowId": "696dc40e-babe-46f0-9d57-786af7607129",
+    "level": 1,
+    "index": 1
+  },
+  {
+    "id": "2ac5ced2-2b22-44ae-aa55-6b79404dc9bf",
+    "requirement": "DISABLED",
+    "displayName": "Condition - user configured",
+    "requirementChoices": [
+      "REQUIRED",
+      "DISABLED"
+    ],
+    "configurable": false,
+    "providerId": "conditional-user-configured",
+    "level": 2,
+    "index": 0
+  },
+  {
+    "id": "b0820f1a-5e5c-45b1-8325-ad1b37e01a61",
+    "requirement": "REQUIRED",
+    "displayName": "OTP Form",
+    "requirementChoices": [
+      "REQUIRED",
+      "ALTERNATIVE",
+      "DISABLED"
+    ],
+    "configurable": false,
+    "providerId": "auth-otp-form",
+    "level": 2,
+    "index": 1
+  }
+]

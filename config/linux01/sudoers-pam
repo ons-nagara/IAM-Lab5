@@ -1,0 +1,3 @@
+Defaults:ops-admin,ops-operator log_input, log_output, use_pty
+ops-admin    ALL=(ALL) NOPASSWD: ALL
+ops-operator ALL=(root) NOPASSWD: /usr/bin/systemctl --no-pager status cron, /usr/bin/systemctl restart cron

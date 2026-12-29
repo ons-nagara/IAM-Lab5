@@ -1,0 +1,26 @@
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="5a000000-0000-4000-8000-000000000002">
+  <name>PAM Operator</name>
+  <description>Limited privileged access, AD group PAM-Operators.</description>
+  <displayName>PAM Operator</displayName>
+  <assignment><targetRef oid="00000000-0000-0000-0000-000000000321" type="c:ArchetypeType"/></assignment>
+  <inducement>
+    <construction>
+      <resourceRef oid="ab913682-b6e2-49df-97f6-c4121bb42543" type="c:ResourceType"/>
+      <kind>account</kind>
+      <intent>default</intent>
+      <association>
+        <ref>ri:group</ref>
+        <outbound>
+          <name>association-for-group</name>
+          <strength>strong</strength>
+          <expression>
+            <value xsi:type="c:ShadowAssociationValueType">
+              <objects><ri:group oid="aee79297-3785-4f7f-9963-741da1eda850" type="c:ShadowType"/></objects>
+            </value>
+          </expression>
+        </outbound>
+      </association>
+    </construction>
+    <focusType>c:UserType</focusType>
+  </inducement>
+</role>

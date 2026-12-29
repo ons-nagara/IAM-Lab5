@@ -1,0 +1,22 @@
+version: v3
+teleport:
+  nodename: teleport
+  data_dir: /var/lib/teleport
+auth_service:
+  enabled: yes
+  cluster_name: teleport.lab.local
+  listen_addr: 0.0.0.0:3025
+  proxy_listener_mode: multiplex
+  session_recording: node-sync
+  authentication:
+    type: local
+    second_factors: ["otp"]
+proxy_service:
+  enabled: yes
+  web_listen_addr: 0.0.0.0:3080
+  public_addr: teleport.lab.local:3080
+  https_keypairs:
+    - key_file: /etc/teleport-tls/privkey.pem
+      cert_file: /etc/teleport-tls/fullchain.pem
+ssh_service:
+  enabled: no

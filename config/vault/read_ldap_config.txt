@@ -1,0 +1,56 @@
+Key                                 Value
+---                                 -----
+anonymous_group_search              false
+binddn                              CN=svc-vault,OU=ServiceAccounts,DC=lab,DC=local
+case_sensitive_names                false
+certificate                         -----BEGIN CERTIFICATE-----
+MIIDZTCCAk2gAwIBAgIQOVHxC0ShZLtDsu0Suow7fjANBgkqhkiG9w0BAQsFADBF
+MRUwEwYKCZImiZPyLGQBGRYFbG9jYWwxEzARBgoJkiaJk/IsZAEZFgNsYWIxFzAV
+BgNVBAMTDmxhYi1TUlYtVkRDLUNBMB4XDTI2MTEyNzEwMzAwNVoXDTMxMTEyNzEw
+NDAwNFowRTEVMBMGCgmSJomT8ixkARkWBWxvY2FsMRMwEQYKCZImiZPyLGQBGRYD
+bGFiMRcwFQYDVQQDEw5sYWItU1JWLVZEQy1DQTCCASIwDQYJKoZIhvcNAQEBBQAD
+ggEPADCCAQoCggEBAJwymHRAbsGIYtj57MzD3/Q4QHkxCTwm0yW00SWG71nGSnl8
+sCYBENgSDkughLng4btNgQqa0+BYT1C9DgEsNJGHaCcI/0CC0xBfB/+3WhHOrMiF
+3Dxktfb3wMZcNpNqx3MXit979MYVizf/awawFbxl/6OYu/Zf49yFSmqoRbQ206f6
+NkZdsYQCUDdMv6pUh4gJpu/hVkwFB/NJCyWyAYdnhylU5GvuHhhRgtguiYK+Bply
+LSTpMI+GXH8qUKDBlrbS1hC2NJlImqUoyKguMweqYX7bt7CgT1MB2/N9zhZIaZZJ
+Dj5uJcGOPIflBzeRJyX6wGuZUBJx1VRfF7y/YwECAwEAAaNRME8wCwYDVR0PBAQD
+AgGGMA8GA1UdEwEB/wQFMAMBAf8wHQYDVR0OBBYEFPK3fYoSoWvMSERBx/NrXFRk
+RVgSMBAGCSsGAQQBgjcVAQQDAgEAMA0GCSqGSIb3DQEBCwUAA4IBAQAX8LMgFTMc
+lxsTE0wMATHmiDZt76WIC+8ks0Ted04UVHcg5hkBe+VMxUMnFoB2ij1ksdVbm2+H
+4XK0GMcVNoDfliBHQn//VHvfTZwf15+GGzQDHUXGCdac22Xd6rzTbp5o2oyHHpxF
+bqnXjE5T3yGvnQOtigRmIO3IjDmh/aERlrD6E1Cqh4abVV7+QFCjOsHh69KHfY92
+WbrJnJCymknHTc4ni8BfXuhKJeTHTmTvrwZr7pr5NOAblt2qnKB34dMzEVs5eJ3e
+KKWd7PHYKeygPx5mfVufatrVlgOYc7+p8tWmI2glQmDMdluBkzJOrTP9WONHekdb
+l/sIjGBsytny
+-----END CERTIFICATE-----
+connection_timeout                  30
+credential_type                     password
+deny_null_bind                      true
+dereference_aliases                 never
+disable_automated_rotation          false
+discoverdn                          false
+enable_samaccountname_login         false
+groupattr                           cn
+groupdn                             n/a
+groupfilter                         (|(memberUid={{.Username}})(member={{.UserDN}})(uniqueMember={{.UserDN}}))
+insecure_tls                        false
+max_page_size                       0
+password_policy                     ad-strong
+request_timeout                     90
+rotation_period                     0s
+rotation_policy                     n/a
+rotation_schedule                   n/a
+rotation_window                     0
+schema                              ad
+skip_static_role_import_rotation    false
+starttls                            false
+tls_max_version                     tls12
+tls_min_version                     tls12
+upndomain                           n/a
+url                                 ldaps://srv-vdc.lab.local:636
+use_token_groups                    false
+userattr                            sAMAccountName
+userdn                              OU=PAM-Managed,DC=lab,DC=local
+userfilter                          ({{.UserAttr}}={{.Username}})
+username_as_alias                   false

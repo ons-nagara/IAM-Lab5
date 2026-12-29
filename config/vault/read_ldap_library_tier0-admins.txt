@@ -1,0 +1,6 @@
+Key                             Value
+---                             -----
+disable_check_in_enforcement    false
+max_ttl                         2h
+service_account_names           [adm-t0-01 adm-t0-02]
+ttl                             1h

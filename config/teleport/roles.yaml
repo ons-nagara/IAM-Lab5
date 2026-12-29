@@ -1,0 +1,33 @@
+kind: role
+version: v7
+metadata:
+  name: linux-operator
+spec:
+  options:
+    max_session_ttl: 8h
+  allow:
+    logins: ['ops-operator']
+    node_labels: {'env': 'lab'}
+    request:
+      roles: ['linux-admin']
+---
+kind: role
+version: v7
+metadata:
+  name: linux-admin
+spec:
+  options:
+    max_session_ttl: 1h
+  allow:
+    logins: ['ops-admin']
+    node_labels: {'env': 'lab'}
+---
+kind: role
+version: v7
+metadata:
+  name: pam-approver
+spec:
+  allow:
+    rules:
+      - resources: ['access_request']
+        verbs: ['list', 'read', 'update']

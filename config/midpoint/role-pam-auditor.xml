@@ -1,0 +1,33 @@
+<role xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="5a000000-0000-4000-8000-000000000003">
+  <name>PAM Auditor</name>
+  <description>Read only control of the PAM, AD group PAM-Auditors. Forbidden with PAM Admin.</description>
+  <displayName>PAM Auditor</displayName>
+  <assignment><targetRef oid="00000000-0000-0000-0000-000000000321" type="c:ArchetypeType"/></assignment>
+  <assignment>
+    <policyRule>
+      <name>sod-exclude-pam-admin</name>
+      <policyConstraints><exclusion><targetRef oid="5a000000-0000-4000-8000-000000000001" type="c:RoleType"/></exclusion></policyConstraints>
+      <policyActions><enforcement/></policyActions>
+    </policyRule>
+  </assignment>
+  <inducement>
+    <construction>
+      <resourceRef oid="ab913682-b6e2-49df-97f6-c4121bb42543" type="c:ResourceType"/>
+      <kind>account</kind>
+      <intent>default</intent>
+      <association>
+        <ref>ri:group</ref>
+        <outbound>
+          <name>association-for-group</name>
+          <strength>strong</strength>
+          <expression>
+            <value xsi:type="c:ShadowAssociationValueType">
+              <objects><ri:group oid="ba98433a-1fce-4d20-bc95-9cf3e13ef9aa" type="c:ShadowType"/></objects>
+            </value>
+          </expression>
+        </outbound>
+      </association>
+    </construction>
+    <focusType>c:UserType</focusType>
+  </inducement>
+</role>

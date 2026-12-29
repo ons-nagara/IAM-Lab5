@@ -1,0 +1,82 @@
+{
+  "id": "cf4b9d79-ccdd-4b1f-8e10-271166ac90bd",
+  "name": "ad-attributes",
+  "description": "",
+  "protocol": "openid-connect",
+  "attributes": {
+    "include.in.token.scope": "false",
+    "display.on.consent.screen": "true",
+    "gui.order": "",
+    "consent.screen.text": ""
+  },
+  "protocolMappers": [
+    {
+      "id": "293d91be-01ad-4cd5-acad-5ad63a144d84",
+      "name": "phoneNumber",
+      "protocol": "openid-connect",
+      "protocolMapper": "oidc-usermodel-attribute-mapper",
+      "consentRequired": false,
+      "config": {
+        "introspection.token.claim": "true",
+        "userinfo.token.claim": "true",
+        "user.attribute": "phoneNumber",
+        "id.token.claim": "true",
+        "lightweight.claim": "false",
+        "access.token.claim": "true",
+        "claim.name": "phoneNumber",
+        "jsonType.label": "String"
+      }
+    },
+    {
+      "id": "298c4c00-4c8b-41c7-bc48-e35d2a3c2e02",
+      "name": "department",
+      "protocol": "openid-connect",
+      "protocolMapper": "oidc-usermodel-attribute-mapper",
+      "consentRequired": false,
+      "config": {
+        "introspection.token.claim": "true",
+        "userinfo.token.claim": "true",
+        "user.attribute": "department",
+        "id.token.claim": "true",
+        "lightweight.claim": "false",
+        "access.token.claim": "true",
+        "claim.name": "department",
+        "jsonType.label": "String"
+      }
+    },
+    {
+      "id": "2e3d2e2c-a725-4992-bd5f-3464978d74dd",
+      "name": "title",
+      "protocol": "openid-connect",
+      "protocolMapper": "oidc-usermodel-attribute-mapper",
+      "consentRequired": false,
+      "config": {
+        "introspection.token.claim": "true",
+        "userinfo.token.claim": "true",
+        "user.attribute": "title",
+        "id.token.claim": "true",
+        "lightweight.claim": "false",
+        "access.token.claim": "true",
+        "claim.name": "title",
+        "jsonType.label": "String"
+      }
+    },
+    {
+      "id": "7a176695-5379-4be3-b6e6-205da3cb6262",
+      "name": "groups",
+      "protocol": "openid-connect",
+      "protocolMapper": "oidc-group-membership-mapper",
+      "consentRequired": false,
+      "config": {
+        "full.path": "false",
+        "introspection.token.claim": "true",
+        "userinfo.token.claim": "true",
+        "multivalued": "true",
+        "id.token.claim": "true",
+        "lightweight.claim": "false",
+        "access.token.claim": "true",
+        "claim.name": "groups"
+      }
+    }
+  ]
+}

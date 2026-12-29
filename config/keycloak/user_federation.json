@@ -1,0 +1,95 @@
+[
+  {
+    "id": "e520156e-98a5-4195-bf14-921b3d25b0d5",
+    "name": "AD-lab.local",
+    "providerId": "ldap",
+    "providerType": "org.keycloak.storage.UserStorageProvider",
+    "parentId": "8bb1d948-7506-42ba-9ff1-9a73843dd645",
+    "config": {
+      "fullSyncPeriod": [
+        "3600"
+      ],
+      "pagination": [
+        "false"
+      ],
+      "startTls": [
+        "false"
+      ],
+      "usersDn": [
+        "OU=Employees,DC=lab,DC=local"
+      ],
+      "connectionPooling": [
+        "false"
+      ],
+      "cachePolicy": [
+        "DEFAULT"
+      ],
+      "useKerberosForPasswordAuthentication": [
+        "false"
+      ],
+      "importEnabled": [
+        "true"
+      ],
+      "enabled": [
+        "true"
+      ],
+      "bindDn": [
+        "CN=svc-keycloak,OU=ServiceAccounts,DC=lab,DC=local"
+      ],
+      "usernameLDAPAttribute": [
+        "sAMAccountName"
+      ],
+      "changedSyncPeriod": [
+        "60"
+      ],
+      "lastSync": [
+        "1798569376"
+      ],
+      "vendor": [
+        "ad"
+      ],
+      "uuidLDAPAttribute": [
+        "objectGUID"
+      ],
+      "allowKerberosAuthentication": [
+        "false"
+      ],
+      "connectionUrl": [
+        "ldaps://SRV-VDC.lab.local:636"
+      ],
+      "syncRegistrations": [
+        "false"
+      ],
+      "authType": [
+        "simple"
+      ],
+      "krbPrincipalAttribute": [
+        "userPrincipalName"
+      ],
+      "searchScope": [
+        "2"
+      ],
+      "useTruststoreSpi": [
+        "always"
+      ],
+      "usePasswordModifyExtendedOp": [
+        "false"
+      ],
+      "trustEmail": [
+        "false"
+      ],
+      "userObjectClasses": [
+        "person, organizationalPerson, user"
+      ],
+      "rdnLDAPAttribute": [
+        "cn"
+      ],
+      "editMode": [
+        "WRITABLE"
+      ],
+      "validatePasswordPolicy": [
+        "false"
+      ]
+    }
+  }
+]

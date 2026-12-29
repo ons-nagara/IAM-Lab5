@@ -1,0 +1,17 @@
+Key                                     Value
+---                                     -----
+bound_issuer                            n/a
+default_role                            pam
+jwks_ca_pem                             n/a
+jwks_pairs                              []
+jwks_url                                n/a
+jwt_supported_algs                      []
+jwt_validation_pubkeys                  []
+namespace_in_state                      true
+oidc_client_id                          vault
+oidc_discovery_ca_pem                   n/a
+oidc_discovery_url                      http://keycloak.lab.local:8080/realms/lab-realm
+oidc_response_mode                      n/a
+oidc_response_types                     []
+provider_config                         map[]
+unsupported_critical_cert_extensions    []
